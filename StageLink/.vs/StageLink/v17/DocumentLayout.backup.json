@@ -1,13 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Ivan Alejandro Urso\\Desktop\\Recuperatorio Ingenieria de Software\\StageLink\\",
+  "WorkspaceRootPath": "C:\\Users\\dpere\\Downloads\\Recuperatorio-Ingenieria-Software\\StageLink\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BBC36803-CA47-4BAC-8AF9-7089ACD9BF2A}|StageLink\\GUI_391IAU.csproj|c:\\users\\ivan alejandro urso\\desktop\\recuperatorio ingenieria de software\\stagelink\\stagelink\\gestiondeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C0C2F387-16CA-4C11-BF36-22E541D83C0B}|DAL_391IAU\\DAL_391IAU.csproj|c:\\users\\dpere\\downloads\\recuperatorio-ingenieria-software\\stagelink\\dal_391iau\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0C2F387-16CA-4C11-BF36-22E541D83C0B}|DAL_391IAU\\DAL_391IAU.csproj|solutionrelative:dal_391iau\\dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBC36803-CA47-4BAC-8AF9-7089ACD9BF2A}|StageLink\\GUI_391IAU.csproj|c:\\users\\dpere\\downloads\\recuperatorio-ingenieria-software\\stagelink\\stagelink\\gestiondeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBC36803-CA47-4BAC-8AF9-7089ACD9BF2A}|StageLink\\GUI_391IAU.csproj|solutionrelative:stagelink\\gestiondeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBC36803-CA47-4BAC-8AF9-7089ACD9BF2A}|StageLink\\GUI_391IAU.csproj|C:\\Users\\Ivan Alejandro Urso\\Desktop\\Recuperatorio Ingenieria de Software\\StageLink\\stagelink\\gestiondeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{BBC36803-CA47-4BAC-8AF9-7089ACD9BF2A}|StageLink\\GUI_391IAU.csproj|C:\\Users\\dpere\\Downloads\\Recuperatorio-Ingenieria-Software\\StageLink\\stagelink\\gestiondeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BBC36803-CA47-4BAC-8AF9-7089ACD9BF2A}|StageLink\\GUI_391IAU.csproj|solutionrelative:stagelink\\gestiondeusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -18,23 +22,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "DAL.cs",
+              "DocumentMoniker": "C:\\Users\\dpere\\Downloads\\Recuperatorio-Ingenieria-Software\\StageLink\\DAL_391IAU\\DAL.cs",
+              "RelativeDocumentMoniker": "DAL_391IAU\\DAL.cs",
+              "ToolTip": "C:\\Users\\dpere\\Downloads\\Recuperatorio-Ingenieria-Software\\StageLink\\DAL_391IAU\\DAL.cs",
+              "RelativeToolTip": "DAL_391IAU\\DAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:35:43.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "GestionDeUsuarios.cs",
-              "DocumentMoniker": "C:\\Users\\Ivan Alejandro Urso\\Desktop\\Recuperatorio Ingenieria de Software\\StageLink\\StageLink\\GestionDeUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\dpere\\Downloads\\Recuperatorio-Ingenieria-Software\\StageLink\\StageLink\\GestionDeUsuarios.cs",
               "RelativeDocumentMoniker": "StageLink\\GestionDeUsuarios.cs",
-              "ToolTip": "C:\\Users\\Ivan Alejandro Urso\\Desktop\\Recuperatorio Ingenieria de Software\\StageLink\\StageLink\\GestionDeUsuarios.cs",
+              "ToolTip": "C:\\Users\\dpere\\Downloads\\Recuperatorio-Ingenieria-Software\\StageLink\\StageLink\\GestionDeUsuarios.cs",
               "RelativeToolTip": "StageLink\\GestionDeUsuarios.cs",
               "ViewState": "AgIAAFECAAAAAAAAAAAiwF0CAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -43,9 +52,9 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "GestionDeUsuarios.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Ivan Alejandro Urso\\Desktop\\Recuperatorio Ingenieria de Software\\StageLink\\StageLink\\GestionDeUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\dpere\\Downloads\\Recuperatorio-Ingenieria-Software\\StageLink\\StageLink\\GestionDeUsuarios.cs",
               "RelativeDocumentMoniker": "StageLink\\GestionDeUsuarios.cs",
               "ToolTip": "D:\\Estudios\\2025\\UAI Tercer A\u00F1o\\Materias primer cuatrimestre, Tercer a\u00F1o\\Ingenieria de Software\\nuevo\\Programacion\\StageLinkTermiadoPrimerCuatrimestre\\StageLink\\GestionDeUsuarios.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

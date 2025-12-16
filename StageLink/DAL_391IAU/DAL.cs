@@ -14,7 +14,7 @@ namespace DAL_391IAU
 {
     public static class DAL
     {
-        private static readonly string connectionString = @"Server=DESKTOP-06GODJN\MSSQLSERVER01;Database=A_StageLink;Integrated Security=True;";
+        private static readonly string connectionString = @"Server=.;Database=A_StageLink;Integrated Security=True;";
 
         public static bool InsertarUsuario(BEUsuario usuario)
         {

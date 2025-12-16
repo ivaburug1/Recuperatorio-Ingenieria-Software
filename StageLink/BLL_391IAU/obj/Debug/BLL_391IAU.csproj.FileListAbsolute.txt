@@ -56,3 +56,18 @@ C:\Users\Ivan Alejandro Urso\Desktop\ingenieria-software\nuevo\Programacion\Stag
 C:\Users\Ivan Alejandro Urso\Desktop\ingenieria-software\nuevo\Programacion\StageLinkTermiadoPrimerCuatrimestre\BLL_391IAU\obj\Debug\BLL_391IAU.csproj.Up2Date
 C:\Users\Ivan Alejandro Urso\Desktop\ingenieria-software\nuevo\Programacion\StageLinkTermiadoPrimerCuatrimestre\BLL_391IAU\obj\Debug\BLL_391IAU.dll
 C:\Users\Ivan Alejandro Urso\Desktop\ingenieria-software\nuevo\Programacion\StageLinkTermiadoPrimerCuatrimestre\BLL_391IAU\obj\Debug\BLL_391IAU.pdb
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\BLL_391IAU.dll
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\BLL_391IAU.pdb
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\BE_391IAU.dll
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\DAL_391IAU.dll
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\Newtonsoft.Json.dll
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\SessionManager_391IAU.dll
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\BE_391IAU.pdb
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\DAL_391IAU.pdb
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\SessionManager_391IAU.pdb
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\bin\Debug\Newtonsoft.Json.xml
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\obj\Debug\BLL_391IAU.csproj.AssemblyReference.cache
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\obj\Debug\BLL_391IAU.csproj.CoreCompileInputs.cache
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\obj\Debug\BLL_391IAU.csproj.Up2Date
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\obj\Debug\BLL_391IAU.dll
+C:\Users\dpere\Downloads\Recuperatorio-Ingenieria-Software\StageLink\BLL_391IAU\obj\Debug\BLL_391IAU.pdb
